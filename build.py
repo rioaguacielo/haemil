@@ -9,9 +9,10 @@ LOGO=re.sub(r'<svg ','<svg aria-hidden="true" ',(I/'logo.svg').read_text(),count
 NAV=[('works/','Works'),('about/','About'),('news/','News'),('contact/','Contact')]
 NAME=f'{S["studio"]}, ceramics by {S["artist"]}'
 
+def ver(f): return hashlib.md5((I/f).read_bytes()).hexdigest()[:8]  # a replaced photo gets a new address, so browsers never show the old one
 def img(p,cls='',eager=False):
     w,h=Image.open(I/p['image']).size
-    return f'<img{f" class={cls}" if cls else ""} src="{{up}}assets/img/{p["image"]}" width="{w}" height="{h}" alt="{e(p["alt"])}"{"" if eager else " loading=lazy"}>'
+    return f'<img{f" class={cls}" if cls else ""} src="{{up}}assets/img/{p["image"]}?v={ver(p["image"])}" width="{w}" height="{h}" alt="{e(p["alt"])}"{"" if eager else " loading=lazy"}>'
 def page(path,title,desc,body,cur='',js=''):
     up='../'*path.count('/')
     nav=''.join(f'<a href="{up}{h}"{" aria-current=page" if h==cur else ""}>{t}</a>' for h,t in NAV)
