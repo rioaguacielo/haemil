@@ -1,0 +1,61 @@
+@font-face{font-family:Hahmlet;font-weight:300;src:url(fonts/hahmlet-latin-300-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0-24F,U+2000-206F}
+@font-face{font-family:Hahmlet;font-weight:400;src:url(fonts/hahmlet-latin-400-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0-24F,U+2000-206F}
+@font-face{font-family:Hahmlet;font-weight:600;src:url(fonts/hahmlet-latin-600-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0-24F,U+2000-206F}
+@font-face{font-family:Hahmlet;font-weight:400;src:url(fonts/hahmlet-ko-subset.woff2) format("woff2");font-display:swap;unicode-range:U+AC00-D7A3}
+/* colors come from the studio's own photographs: dusk wall, porcelain, ink. Red belongs to the seal only. */
+:root{--wall:#8f9898;--dusk:#87878b;--dusk-deep:#4d4b50;--porcelain:#f0f0f1;--white:#fff;--ink:#242326;--soft:#5d5b62;--gut:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:400 18px/1.7 Hahmlet,"Noto Serif KR",serif;color:var(--ink);background:var(--porcelain)}
+img{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;z-index:9}
+h1,h2,h3{font-weight:400;line-height:1.14;letter-spacing:-.015em;text-wrap:balance}
+.head{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:22px var(--gut)}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;font-size:22px}
+.brand svg{height:44px;width:auto;display:block}
+.nav{display:flex;flex-wrap:wrap;gap:6px 28px}
+.nav a{text-decoration:none;padding:6px 0;border-bottom:1px solid transparent}
+.nav a:hover,.nav a[aria-current]{border-color:currentColor}
+/* first screen: the village stands at the bottom, words sit in the empty wall above its roofs */
+.hero{position:relative;height:clamp(640px,100svh,1000px);background:var(--wall);overflow:hidden}
+.hero .head{position:relative;z-index:2}
+.hero-photo{position:absolute;left:0;bottom:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%;max-width:none}
+.hero-text{position:absolute;z-index:2;left:45%;right:var(--gut);top:clamp(96px,13svh,140px)}
+.hero h1{font-size:clamp(34px,4.3vw,66px);font-weight:400;max-width:12em}
+.hero p{margin-top:16px;font-size:19px}.hero .btn{margin-top:22px}
+/* the text on the clay, translated */
+.writing{background:#fff;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,7vw,120px);align-items:center;padding:clamp(56px,8vw,120px) var(--gut)}
+.writing img{width:100%;max-height:86vh;object-fit:cover}
+.writing h2{font-size:clamp(26px,3vw,40px)}
+blockquote{margin:26px 0 0;font-size:clamp(20px,1.7vw,25px);line-height:1.62;font-weight:300}blockquote p+p{margin-top:1em}
+.writing blockquote,.writing p{max-width:32em}.credit{margin-top:26px;color:var(--soft);font-size:16px}
+/* works stand on one ground line, like houses on a street */
+.street{padding:clamp(64px,9vw,130px) var(--gut) 0}
+.street h2,.page h1{font-size:clamp(32px,4.2vw,58px)}
+.row{display:flex;flex-wrap:wrap;align-items:flex-end;gap:40px clamp(24px,5vw,80px);margin-top:48px;margin-right:calc(var(--gut)*-1);overflow-x:clip}
+.row figure{position:relative}
+.p{display:block;position:relative;height:calc(var(--h)*min(4.8px,1.02vw))}
+.p::after{content:"";position:absolute;left:0;bottom:0;width:100vw;height:2px;background:var(--ink)}
+.row img{height:100%;width:auto}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:40px clamp(28px,6vw,96px);margin-top:36px}h3{font-size:26px}.pair p,.series>p{max-width:34em;margin-top:8px}.series{padding-top:clamp(40px,5vw,72px)}.series h2{font-size:clamp(26px,3vw,42px)}.series:last-child{padding-bottom:110px}main>.page:has(+.series){padding-bottom:0}
+.wall{columns:2;column-gap:clamp(16px,2.4vw,36px);margin-top:48px}.wall img{width:100%;margin-bottom:clamp(16px,2.4vw,36px);break-inside:avoid}.portrait{max-width:420px;width:100%;margin-bottom:36px}
+ul{list-style:none;padding:0}
+.ko{color:var(--soft);font-size:.92em}
+.more{display:inline-block;margin:36px 0 0}
+.page{padding:clamp(36px,6vw,90px) var(--gut) clamp(64px,9vw,130px)}
+.page>p,.prose p{max-width:36em;margin-top:22px}
+.work{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,6vw,96px);align-items:end}
+.work img{width:100%}
+dl{margin-top:28px;display:grid;grid-template-columns:auto 1fr;gap:6px 22px}dt{color:var(--soft)}dd{margin:0}
+.btn{display:inline-block;margin-top:32px;background:var(--ink);color:#fff;border:0;padding:13px 24px;font:inherit;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--dusk-deep)}
+.btn[disabled]{opacity:.55;cursor:not-allowed}
+form{max-width:36em;margin-top:32px}label{display:block;margin-top:20px}
+input,textarea{width:100%;margin-top:6px;padding:12px;font:inherit;border:1px solid var(--soft);background:#fff;color:inherit;border-radius:0}
+.foot{background:#fff;padding:44px var(--gut);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:28px}
+.foot img{width:64px}
+.draft{background:#fff;color:var(--ink);padding:8px var(--gut);font-size:15px}
+@media(max-width:760px){body{font-size:17px}.work{grid-template-columns:1fr}.row figure{width:calc(var(--h)*.86%)}.p{height:auto}.row img{width:100%;height:auto}.hero{height:clamp(700px,100svh,860px)}.hero-photo{height:auto;width:225vw;left:-56vw;-webkit-mask:linear-gradient(transparent,#000 24%);mask:linear-gradient(transparent,#000 24%)}.hero-text{left:var(--gut);top:150px}.writing,.pair{grid-template-columns:1fr}.wall{columns:1}.head{align-items:flex-start;flex-direction:column;gap:12px}.nav{gap:4px 20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
