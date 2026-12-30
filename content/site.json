@@ -1,36 +1,172 @@
 {
-  "site": {"studio":"Haemil","artist":"Jung Minse","artist_ko":"정민세","place":"Yeoju, South Korea","draft":true,"form_action":"","public_email":"","instagram":""},
+  "site": {
+    "studio": "Haemil",
+    "artist": "Jung Minse",
+    "artist_ko": "정민세",
+    "place": "Yeoju, South Korea",
+    "draft": true,
+    "form_action": "",
+    "public_email": "",
+    "instagram": ""
+  },
   "writing": {
-    "image":"studio-house-writing.jpg",
-    "alt":"Brush-written Korean text in black and gold, running down the corner of a white ceramic house",
-    "heading":"One of the houses reads",
-    "text":["“A bit big for one person,” say most people who visit my studio. When winter comes there is no real way to heat the place, so I drag a fan-shaped heater to wherever I am working. That is how I get through the winter.",
-            "In life you get knocked about here and there. There are many days when the heart feels cold, and each time I take out the happy memories of my childhood. Memories become a heater for the cold moments and give me the strength to hold on, even if they cannot warm the whole world."],
-    "credit":"Written by Jung Minse on the walls of a house from My Old Stories. Translated from Korean."
+    "image": "studio-house-writing.jpg",
+    "alt": "Brush-written Korean text in black and gold, running down the corner of a white ceramic house",
+    "heading": "One of the houses reads",
+    "text": [
+      "“A bit big for one person,” say most people who visit my studio. When winter comes there is no real way to heat the place, so I drag a fan-shaped heater to wherever I am working. That is how I get through the winter.",
+      "In life you get knocked about here and there. There are many days when the heart feels cold, and each time I take out the happy memories of my childhood. Memories become a heater for the cold moments and give me the strength to hold on, even if they cannot warm the whole world."
+    ],
+    "credit": "Written by Jung Minse on the walls of a house from My Old Stories. Translated from Korean."
   },
   "series": [
-    {"slug":"my-old-stories","title":"My Old Stories","title_ko":"나의 옛날 이야기",
-     "text":"White ceramic houses with handwriting on their roofs and walls. Behind the windows sit small things: a gold moon, a crown, a few bare branches, a tiny house.",
-     "pieces":[
-      {"image":"house-moon-crown.jpg","h":78,"home":true,"alt":"White ceramic house with a gold moon and a gold crown in its windows"},
-      {"image":"house-branches-writing.jpg","h":100,"home":true,"alt":"Tall narrow house with black brush writing on the roof and gold writing down the side"},
-      {"image":"house-branches.jpg","h":92,"alt":"Front of the tall house, with thin branches and a tiny house in its pointed window"},
-      {"image":"studio-house.jpg","h":88,"alt":"White house with a lit window and dense Korean writing on one corner"},
-      {"image":"house-gold-window.jpg","h":62,"alt":"Low, wide house with a gold ball in a small window and fine writing on the roof"},
-      {"image":"long-house.jpg","h":66,"alt":"Long house seen from above, with writing that turns from gold to black"}]},
-    {"slug":"the-child-who-raises-a-fox","title":"The Child Who Raises a Fox","title_ko":"여우를 기르는 아이",
-     "text":"A thin figure in red and white stripes, with hair standing on end, rides a snail, waves, and thinks. In one work the figure sits on the Korean word for life, 삶, built from four large ceramic letters. A yellow fox appears nearby.",
-     "pieces":[
-      {"image":"figure-on-houses.jpg","h":96,"home":true,"alt":"Striped figure sitting on four large ceramic letters that spell the Korean word for life"},
-      {"image":"snail.jpg","h":80,"home":true,"alt":"Striped figure waving from the back of a yellow snail, on a panel covered in Korean writing"},
-      {"image":"figure-red-box.jpg","h":100,"home":true,"alt":"Striped figure sitting on a deep red box, chin on hand"},
-      {"image":"yellow-fox.jpg","h":70,"home":true,"alt":"Yellow fox with an orange scarf climbing the edge of a written panel"},
-      {"image":"figure-roof.jpg","h":100,"alt":"Close view of the striped figure resting its chin on its hand on top of the ceramic letters"}]}
+    {
+      "slug": "my-old-stories",
+      "title": "My Old Stories",
+      "title_ko": "나의 옛날 이야기",
+      "text": "White ceramic houses, each with its own shape and its own story written on the roof and walls. Behind the windows sit small things: a gold moon, a crown, a few bare branches, a tiny house.",
+      "pieces": [
+        {
+          "image": "house-moon-crown.jpg",
+          "h": 78,
+          "home": true,
+          "alt": "White ceramic house with a gold moon and a gold crown in its windows"
+        },
+        {
+          "image": "house-branches-writing.jpg",
+          "h": 100,
+          "home": true,
+          "alt": "Tall narrow house with black brush writing on the roof and gold writing down the side"
+        },
+        {
+          "image": "house-branches.jpg",
+          "h": 92,
+          "alt": "Front of the tall house, with thin branches and a tiny house in its pointed window"
+        },
+        {
+          "image": "studio-house.jpg",
+          "h": 88,
+          "alt": "White house with a lit window and dense Korean writing on one corner"
+        },
+        {
+          "image": "house-gold-window.jpg",
+          "h": 62,
+          "alt": "Low, wide house with a gold ball in a small window and fine writing on the roof"
+        },
+        {
+          "image": "long-house.jpg",
+          "h": 66,
+          "alt": "Long house seen from above, with writing that turns from gold to black"
+        },
+        {
+          "image": "house-back-writing.jpg",
+          "h": 74,
+          "alt": "Back of a white house, with three short lines of Korean handwriting and the artist's signature",
+          "caption": "On the back of one house: “Sometimes longing becomes medicine.”"
+        }
+      ],
+      "statement": [
+        "My Old Stories began with the thought that a house is very much like a person. The houses look alike, yet each one holds its own shape and its own story, and inside each is a self with another world within it. The series puts that into a visual language.",
+        "I hope that through these houses you will come across your own past and the stories you had forgotten, and quietly meet the person you were then."
+      ]
+    },
+    {
+      "slug": "the-child-who-raises-a-fox",
+      "title": "The Child Who Raises a Fox",
+      "title_ko": "여우를 기르는 아이",
+      "text": "A child in red and white stripes, the fox from The Little Prince, and the small thoughts of ordinary days. The child rides a snail, plays the flute on a stair, and sits thinking on the Korean word for life, 삶, while a white cat sleeps nearby.",
+      "pieces": [
+        {
+          "image": "life-and-cat.jpg",
+          "h": 92,
+          "alt": "Striped figure sitting on large ceramic letters that spell the Korean word for life, beside a white cat asleep on a block",
+          "home": true
+        },
+        {
+          "image": "flute-stairs.jpg",
+          "h": 104,
+          "alt": "Tall grey panel with the striped figure playing a flute at the top of a white stair, under letter-like shapes",
+          "home": true
+        },
+        {
+          "image": "panel-moon-crown.jpg",
+          "h": 98,
+          "alt": "Panel covered in scratched Korean writing, with the striped figure on a red box, a moon, a cloud, a paper boat and a crown",
+          "home": true
+        },
+        {
+          "image": "snail-panel.jpg",
+          "h": 62,
+          "alt": "Long panel covered in Korean writing, with the striped figure riding a yellow snail and a yellow fox at the lower left",
+          "home": true
+        },
+        {
+          "image": "figure-on-houses.jpg",
+          "h": 96,
+          "alt": "Striped figure sitting on four large ceramic letters that spell the Korean word for life"
+        },
+        {
+          "image": "snail.jpg",
+          "h": 80,
+          "alt": "Striped figure waving from the back of a yellow snail, on a panel covered in Korean writing"
+        },
+        {
+          "image": "flute-detail.jpg",
+          "h": 96,
+          "alt": "Close view of the striped figure playing a flute"
+        },
+        {
+          "image": "yellow-fox.jpg",
+          "h": 70,
+          "alt": "Yellow fox with an orange scarf climbing the edge of a written panel"
+        },
+        {
+          "image": "figure-red-box.jpg",
+          "h": 100,
+          "alt": "Striped figure sitting on a deep red box, chin on hand"
+        },
+        {
+          "image": "white-cat.jpg",
+          "h": 62,
+          "alt": "White glazed cat asleep on its side with its legs in the air"
+        }
+      ],
+      "statement": [
+        "The Child Who Raises a Fox takes the fox from The Little Prince out of its story and lets it meet a child who lives today. Together they stand for me and the one who shares my life. I make these pieces from the small thoughts of ordinary days, the way one keeps a diary or meditates. They are a kind of essay, and a poem of my own.",
+        "I hope the series wakes the child in you, and brings you back to the people you hold dear and the many stories you share with them."
+      ]
+    }
   ],
-  "others":[{"image":"white-cat.jpg","h":62,"alt":"White glazed cat asleep on its side with its legs in the air"}],
+  "others": [
+    {
+      "image": "blocks-white-ball.jpg",
+      "h": 92,
+      "alt": "White porcelain blocks stacked like a small city, with two gold blocks and a white ball"
+    },
+    {
+      "image": "blocks-gold-ball.jpg",
+      "h": 92,
+      "alt": "White porcelain blocks holding a mirror-bright gold ball"
+    },
+    {
+      "image": "flower-house.jpg",
+      "h": 96,
+      "alt": "House-shaped panel covered in red, blue and yellow ceramic flowers"
+    }
+  ],
   "news": [],
-  "about": {"image":"","alt":"",
-    "paragraphs":["Jung Minse is a ceramic artist in Yeoju, South Korea. At the studio, Haemil, Minse makes everyday tableware, calligraphy pieces, and small ceramic objects.",
-      "Handwriting is part of the work. Minse writes in Korean on the surface of the clay, so each piece can be read as well as looked at."],
-    "cv":[]}
+  "about": {
+    "image": "jung-minse.jpg",
+    "alt": "Jung Minse in a striped sweater, smiling in front of a framed work in the gallery",
+    "paragraphs": [
+      "Jung Minse is a ceramic artist in Yeoju, South Korea. At the studio, Haemil, Minse makes everyday tableware, calligraphy pieces, and small ceramic objects.",
+      "Handwriting is part of the work. Minse writes in Korean on the surface of the clay, so each piece can be read as well as looked at."
+    ],
+    "cv": [],
+    "exhibition": {
+      "image": "exhibition.jpg",
+      "alt": "Gallery floor with the striped figure and white cat on a bed of grey stones, and the white houses on plinths behind",
+      "caption": "The two series shown together, October 2023"
+    }
+  }
 }

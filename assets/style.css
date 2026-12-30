@@ -19,10 +19,11 @@ h1,h2,h3{font-weight:400;line-height:1.14;letter-spacing:-.015em;text-wrap:balan
 .nav a{text-decoration:none;padding:6px 0;border-bottom:1px solid transparent}
 .nav a:hover,.nav a[aria-current]{border-color:currentColor}
 /* first screen: the village stands at the bottom, words sit in the empty wall above its roofs */
-.hero{position:relative;height:clamp(640px,100svh,1000px);background:var(--wall);overflow:hidden}
+/* never shorter than the photo at full width, so its roofs stay below the words */
+.hero{position:relative;height:max(640px,min(100svh,1000px),62.6vw);background:var(--wall);overflow:hidden}
 .hero .head{position:relative;z-index:2}
 .hero-photo{position:absolute;left:0;bottom:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%;max-width:none}
-.hero-text{position:absolute;z-index:2;left:45%;right:var(--gut);top:clamp(96px,13svh,140px)}
+.hero-text{position:absolute;z-index:2;left:45%;right:var(--gut);top:clamp(96px,8vw,170px)}
 .hero h1{font-size:clamp(34px,4.3vw,66px);font-weight:400;max-width:12em}
 .hero p{margin-top:16px;font-size:19px}.hero .btn{margin-top:22px}
 /* the text on the clay, translated */
@@ -40,7 +41,10 @@ blockquote{margin:26px 0 0;font-size:clamp(20px,1.7vw,25px);line-height:1.62;fon
 .p::after{content:"";position:absolute;left:0;bottom:0;width:100vw;height:2px;background:var(--ink)}
 .row img{height:100%;width:auto}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:40px clamp(28px,6vw,96px);margin-top:36px}h3{font-size:26px}.pair p,.series>p{max-width:34em;margin-top:8px}.series{padding-top:clamp(40px,5vw,72px)}.series h2{font-size:clamp(26px,3vw,42px)}.series:last-child{padding-bottom:110px}main>.page:has(+.series){padding-bottom:0}
-.wall{columns:2;column-gap:clamp(16px,2.4vw,36px);margin-top:48px}.wall img{width:100%;margin-bottom:clamp(16px,2.4vw,36px);break-inside:avoid}.portrait{max-width:420px;width:100%;margin-bottom:36px}
+.wall{columns:2;column-gap:clamp(16px,2.4vw,36px);margin-top:48px}.wall figure{margin-bottom:clamp(16px,2.4vw,36px);break-inside:avoid}.wall img{width:100%}figcaption{margin-top:12px;font-size:16px;color:var(--soft)}
+.statement{max-width:36em;margin-top:30px;font-size:clamp(19px,1.5vw,22px)}.statement p+p{margin-top:1em}
+.bio{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,6vw,96px);align-items:end}.portrait{width:100%}
+.show{background:#fff;padding:clamp(40px,6vw,90px) var(--gut)}.show img{max-height:92vh;width:auto}
 ul{list-style:none;padding:0}
 .ko{color:var(--soft);font-size:.92em}
 .more{display:inline-block;margin:36px 0 0}
@@ -57,5 +61,5 @@ input,textarea{width:100%;margin-top:6px;padding:12px;font:inherit;border:1px so
 .foot{background:#fff;padding:44px var(--gut);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:28px}
 .foot img{width:64px}
 .draft{background:#fff;color:var(--ink);padding:8px var(--gut);font-size:15px}
-@media(max-width:760px){body{font-size:17px}.work{grid-template-columns:1fr}.row figure{width:calc(var(--h)*.86%)}.p{height:auto}.row img{width:100%;height:auto}.hero{height:clamp(700px,100svh,860px)}.hero-photo{height:auto;width:225vw;left:-56vw;-webkit-mask:linear-gradient(transparent,#000 24%);mask:linear-gradient(transparent,#000 24%)}.hero-text{left:var(--gut);top:150px}.writing,.pair{grid-template-columns:1fr}.wall{columns:1}.head{align-items:flex-start;flex-direction:column;gap:12px}.nav{gap:4px 20px}}
+@media(max-width:760px){body{font-size:17px}.work{grid-template-columns:1fr}.row figure{width:calc(var(--h)*.86%)}.p{height:auto}.row img{width:100%;height:auto}.hero{height:clamp(700px,100svh,860px)}.hero-photo{height:auto;width:225vw;left:-56vw;-webkit-mask:linear-gradient(transparent,#000 24%);mask:linear-gradient(transparent,#000 24%)}.hero-text{left:var(--gut);top:150px}.writing,.pair,.bio{grid-template-columns:1fr}.wall{columns:1}.head{align-items:flex-start;flex-direction:column;gap:12px}.nav{gap:4px 20px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
