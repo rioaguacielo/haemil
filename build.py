@@ -48,7 +48,7 @@ ASK='<section class="ask"><div class="wrap"><h2>Ask about a work</h2><div><p>Tel
 page('',NAME,f'Ceramic houses, figures and calligraphy by {S["artist"]}, made in {S["place"]}.',
  '<section class="hero"><div class="wrap"><h1>White houses with stories written on them</h1></div>'
  +img({'image':'village.jpg','alt':'A village of white ceramic houses covered in Korean handwriting, with a gold moon and a crown in the windows'},eager=True)
- +f'</section><section class="wrap intro"><p>{e(S["artist"])} is a ceramic artist in {e(S["place"])}. He builds small houses out of clay, writes on them by hand, and sets something small behind each window.</p></section>'.replace('He builds','The artist builds')
+ +f'</section><section class="wrap intro"><p>{e(S["artist"])} is a ceramic artist in {e(S["place"])}. He builds small houses out of clay, writes on them by hand, and sets something small behind each window.</p>{LOGO}</section>'.replace('He builds','The artist builds')
  +''.join(f'<section class="wrap series">{head(s,f"""<a class="go" href="{{up}}works/{s["slug"]}/">See the series</a>""")}{grid(s["home"],"works/"+s["slug"]+"/")}</section>'+(QUOTE if n==0 else '') for n,s in enumerate(SR))
  +f'<section class="wrap artist"><div>{img(A)}</div><div>{img(X)}</div><div class="t"><h2>{e(S["artist"])}</h2><p class="ko" lang="ko">{e(S["artist_ko"])}</p><p>{e(A["paragraphs"][0])}</p><a class="go" href="about/">About the artist</a></div></section>'+ASK%'')
 
