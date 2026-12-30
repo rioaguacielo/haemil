@@ -9,7 +9,7 @@ html{scroll-behavior:smooth}
 body{font:400 18px/1.7 Hahmlet,"Noto Serif KR",serif;color:var(--ink);background:var(--porcelain)}
 img{display:block;max-width:100%}
 a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
-a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;z-index:9}
 h1,h2,h3{font-weight:400;line-height:1.14;letter-spacing:-.015em;text-wrap:balance}
 .head{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:22px var(--gut)}
@@ -57,9 +57,11 @@ dl{margin-top:28px;display:grid;grid-template-columns:auto 1fr;gap:6px 22px}dt{c
 .btn:hover{background:var(--dusk-deep)}
 .btn[disabled]{opacity:.55;cursor:not-allowed}
 form{max-width:36em;margin-top:32px}label{display:block;margin-top:20px}
-input,textarea{width:100%;margin-top:6px;padding:12px;font:inherit;border:1px solid var(--soft);background:#fff;color:inherit;border-radius:0}
+input,textarea,select{width:100%;margin-top:6px;padding:12px;font:inherit;border:1px solid var(--soft);background:#fff;color:inherit;border-radius:0}
 .foot{background:#fff;padding:44px var(--gut);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:28px}
 .foot img{width:64px}
 .draft{background:#fff;color:var(--ink);padding:8px var(--gut);font-size:15px}
 @media(max-width:760px){body{font-size:17px}.work{grid-template-columns:1fr}.row figure{width:calc(var(--h)*.86%)}.p{height:auto}.row img{width:100%;height:auto}.hero{height:clamp(700px,100svh,860px)}.hero-photo{height:auto;width:225vw;left:-56vw;-webkit-mask:linear-gradient(transparent,#000 24%);mask:linear-gradient(transparent,#000 24%)}.hero-text{left:var(--gut);top:150px}.writing,.pair,.bio{grid-template-columns:1fr}.wall{columns:1}.head{align-items:flex-start;flex-direction:column;gap:12px}.nav{gap:4px 20px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}form p{margin-top:20px;font-size:16px;color:var(--soft)}form .form-msg{color:var(--ink);font-size:18px}

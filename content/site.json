@@ -5,9 +5,10 @@
     "artist_ko": "정민세",
     "place": "Yeoju, South Korea",
     "draft": true,
-    "form_action": "",
+    "form_action": "https://script.google.com/macros/s/AKfycbzSGkYzuGvQp_G6xVHZZHuydilduFrVXoZ3H0_-JMAJZCFAsgzDZS4NiYXvOauJ6zCG/exec",
     "public_email": "",
-    "instagram": ""
+    "instagram": "",
+    "form_site": "해밀 Haemil (영문)"
   },
   "writing": {
     "image": "studio-house-writing.jpg",
