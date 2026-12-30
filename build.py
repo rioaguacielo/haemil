@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Build the static site from content/site.json. Run: python3 build.py  (output: docs/)"""
-import json,shutil,pathlib,html,re
+import json,shutil,pathlib,html,re,hashlib
 R=pathlib.Path(__file__).parent; D=R/'docs'
 C=json.loads((R/'content/site.json').read_text(encoding='utf8')); S=C['site']; e=html.escape
+CSS=hashlib.md5((R/'assets/style.css').read_bytes()).hexdigest()[:8]  # new address whenever the styles change
 LOGO=re.sub(r'<svg ','<svg aria-hidden="true" ',(R/'assets/img/logo.svg').read_text(),count=1)
 NAV=[('works/','Works'),('about/','About'),('news/','News'),('contact/','Contact')]
 def head(up,cur):
@@ -14,7 +15,7 @@ def page(path,title,desc,body,cur='',hero=False):
     robots='<meta name="robots" content="noindex,nofollow">' if S['draft'] else ''
     b=body.replace('{up}',up)
     out=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(title)}</title><meta name="description" content="{e(desc)}">{robots}<link rel="stylesheet" href="{up}assets/style.css"></head>
+<title>{e(title)}</title><meta name="description" content="{e(desc)}">{robots}<link rel="stylesheet" href="{up}assets/style.css?v={CSS}"></head>
 <body><a class="skip" href="#main">Skip to content</a>{d}{'' if hero else head(up,cur)}<main id="main">{b.replace('{head}',head(up,cur))}</main>
 <footer class="foot"><p>{e(S["studio"])}, {e(S["place"])}<br>Works and photographs &copy; {e(S["artist"])}</p><img src="{up}assets/img/seal.png" alt="Artist's red seal" width="64" height="57"></footer></body></html>'''
     p=D/path/'index.html'; p.parent.mkdir(parents=True,exist_ok=True); p.write_text(out,encoding='utf8')
