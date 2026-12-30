@@ -1,67 +1,73 @@
-@font-face{font-family:Hahmlet;font-weight:300;src:url(fonts/hahmlet-latin-300-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0-24F,U+2000-206F}
-@font-face{font-family:Hahmlet;font-weight:400;src:url(fonts/hahmlet-latin-400-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0-24F,U+2000-206F}
-@font-face{font-family:Hahmlet;font-weight:600;src:url(fonts/hahmlet-latin-600-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0-24F,U+2000-206F}
-@font-face{font-family:Hahmlet;font-weight:400;src:url(fonts/hahmlet-ko-subset.woff2) format("woff2");font-display:swap;unicode-range:U+AC00-D7A3}
-/* colors come from the studio's own photographs: dusk wall, porcelain, ink. Red belongs to the seal only. */
-:root{--wall:#8f9898;--dusk:#87878b;--dusk-deep:#4d4b50;--porcelain:#f0f0f1;--white:#fff;--ink:#242326;--soft:#5d5b62;--gut:clamp(20px,5vw,72px)}
+@font-face{font-family:Pretendard;font-weight:300;src:url(fonts/pretendard-300.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Pretendard;font-weight:400;src:url(fonts/pretendard-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Pretendard;font-weight:600;src:url(fonts/pretendard-600.woff2) format("woff2");font-display:swap}
+/* wall is the photo ground behind every piece, so tiles and bands read as one gallery wall */
+:root{--ink:#17181a;--soft:#5c5f61;--line:#d5d8d7;--wall:#b3b6b5;--night:#1b1c1e;--seal:#c4161c;--gut:clamp(20px,4.2vw,64px);--gap:clamp(12px,1.8vw,28px);--sec:clamp(88px,11vw,176px)}
 *{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{font:400 18px/1.7 Hahmlet,"Noto Serif KR",serif;color:var(--ink);background:var(--porcelain)}
-img{display:block;max-width:100%}
-a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
-a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;z-index:9}
-h1,h2,h3{font-weight:400;line-height:1.14;letter-spacing:-.015em;text-wrap:balance}
-.head{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:22px var(--gut)}
-.brand{display:flex;align-items:center;gap:14px;text-decoration:none;font-size:22px}
-.brand svg{height:44px;width:auto;display:block}
-.nav{display:flex;flex-wrap:wrap;gap:6px 28px}
-.nav a{text-decoration:none;padding:6px 0;border-bottom:1px solid transparent}
-.nav a:hover,.nav a[aria-current]{border-color:currentColor}
-/* first screen: the village stands at the bottom, words sit in the empty wall above its roofs */
-/* never shorter than the photo at full width, so its roofs stay below the words */
-.hero{position:relative;height:max(640px,min(100svh,1000px),62.6vw);background:var(--wall);overflow:hidden}
-.hero .head{position:relative;z-index:2}
-.hero-photo{position:absolute;left:0;bottom:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%;max-width:none}
-.hero-text{position:absolute;z-index:2;left:45%;right:var(--gut);top:clamp(96px,8vw,170px)}
-.hero h1{font-size:clamp(34px,4.3vw,66px);font-weight:400;max-width:12em}
-.hero p{margin-top:16px;font-size:19px}.hero .btn{margin-top:22px}
-/* the text on the clay, translated */
-.writing{background:#fff;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,7vw,120px);align-items:center;padding:clamp(56px,8vw,120px) var(--gut)}
-.writing img{width:100%;max-height:86vh;object-fit:cover}
-.writing h2{font-size:clamp(26px,3vw,40px)}
-blockquote{margin:26px 0 0;font-size:clamp(20px,1.7vw,25px);line-height:1.62;font-weight:300}blockquote p+p{margin-top:1em}
-.writing blockquote,.writing p{max-width:32em}.credit{margin-top:26px;color:var(--soft);font-size:16px}
-/* works stand on one ground line, like houses on a street */
-.street{padding:clamp(64px,9vw,130px) var(--gut) 0}
-.street h2,.page h1{font-size:clamp(32px,4.2vw,58px)}
-.row{display:flex;flex-wrap:wrap;align-items:flex-end;gap:40px clamp(24px,5vw,80px);margin-top:48px;margin-right:calc(var(--gut)*-1);overflow-x:clip}
-.row figure{position:relative}
-.p{display:block;position:relative;height:calc(var(--h)*min(4.8px,1.02vw))}
-.p::after{content:"";position:absolute;left:0;bottom:0;width:100vw;height:2px;background:var(--ink)}
-.row img{height:100%;width:auto}
-.pair{display:grid;grid-template-columns:1fr 1fr;gap:40px clamp(28px,6vw,96px);margin-top:36px}h3{font-size:26px}.pair p,.series>p{max-width:34em;margin-top:8px}.series{padding-top:clamp(40px,5vw,72px)}.series h2{font-size:clamp(26px,3vw,42px)}.series:last-child{padding-bottom:110px}main>.page:has(+.series){padding-bottom:0}
-.wall{columns:2;column-gap:clamp(16px,2.4vw,36px);margin-top:48px}.wall figure{margin-bottom:clamp(16px,2.4vw,36px);break-inside:avoid}.wall img{width:100%}figcaption{margin-top:12px;font-size:16px;color:var(--soft)}
-.statement{max-width:36em;margin-top:30px;font-size:clamp(19px,1.5vw,22px)}.statement p+p{margin-top:1em}
-.bio{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,6vw,96px);align-items:end}.portrait{width:100%}
-.show{background:#fff;padding:clamp(40px,6vw,90px) var(--gut)}.show img{max-height:92vh;width:auto}
-ul{list-style:none;padding:0}
-.ko{color:var(--soft);font-size:.92em}
-.more{display:inline-block;margin:36px 0 0}
-.page{padding:clamp(36px,6vw,90px) var(--gut) clamp(64px,9vw,130px)}
-.page>p,.prose p{max-width:36em;margin-top:22px}
-.work{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,6vw,96px);align-items:end}
-.work img{width:100%}
-dl{margin-top:28px;display:grid;grid-template-columns:auto 1fr;gap:6px 22px}dt{color:var(--soft)}dd{margin:0}
-.btn{display:inline-block;margin-top:32px;background:var(--ink);color:#fff;border:0;padding:13px 24px;font:inherit;text-decoration:none;cursor:pointer}
-.btn:hover{background:var(--dusk-deep)}
-.btn[disabled]{opacity:.55;cursor:not-allowed}
-form{max-width:36em;margin-top:32px}label{display:block;margin-top:20px}
-input,textarea,select{width:100%;margin-top:6px;padding:12px;font:inherit;border:1px solid var(--soft);background:#fff;color:inherit;border-radius:0}
-.foot{background:#fff;padding:44px var(--gut);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:28px}
-.foot img{width:64px}
-.draft{background:#fff;color:var(--ink);padding:8px var(--gut);font-size:15px}
-@media(max-width:760px){body{font-size:17px}.work{grid-template-columns:1fr}.row figure{width:calc(var(--h)*.86%)}.p{height:auto}.row img{width:100%;height:auto}.hero{height:clamp(700px,100svh,860px)}.hero-photo{height:auto;width:225vw;left:-56vw;-webkit-mask:linear-gradient(transparent,#000 24%);mask:linear-gradient(transparent,#000 24%)}.hero-text{left:var(--gut);top:150px}.writing,.pair,.bio{grid-template-columns:1fr}.wall{columns:1}.head{align-items:flex-start;flex-direction:column;gap:12px}.nav{gap:4px 20px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 19px/1.65 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);background:#fff;letter-spacing:-.01em}
+img{display:block;max-width:100%;height:auto}a{color:inherit}
+:focus-visible{outline:3px solid var(--seal);outline-offset:4px}
+.wrap{max-width:calc(1480px + 2*var(--gut));margin:0 auto;padding-inline:var(--gut)}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;z-index:99}
+.draft{background:var(--night);color:#fff;text-align:center;font-size:14px;padding:6px}
+h1,h2{font-weight:300;letter-spacing:-.045em;line-height:1.06;text-wrap:balance}
+h1{font-size:clamp(46px,7.6vw,124px)}h2{font-size:clamp(38px,4.9vw,76px)}
+.ko{color:var(--soft);font-size:19px;margin-top:14px}.cap{color:var(--soft);font-size:16px}
+.go{font-weight:600;font-size:18px;text-decoration:none;border-bottom:2px solid var(--ink);padding:8px 0;white-space:nowrap}.go:hover{color:var(--seal);border-color:var(--seal)}
+.btn{display:inline-block;font:600 19px/1 Pretendard,sans-serif;background:var(--ink);color:#fff;border:0;padding:22px 34px;text-decoration:none;cursor:pointer}.btn:hover{background:var(--seal)}.btn[disabled]{opacity:.55}
 
-.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}form p{margin-top:20px;font-size:16px;color:var(--soft)}form .form-msg{color:var(--ink);font-size:18px}
+.top{position:sticky;top:0;z-index:20;background:#fff}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:88px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;font-size:26px;font-weight:600;letter-spacing:-.03em}.brand svg{height:46px;width:auto}
+.top nav{display:flex;gap:clamp(18px,3vw,44px)}.top nav a{text-decoration:none;font-size:18px;padding:10px 0;border-bottom:2px solid transparent}.top nav a:hover,.top nav [aria-current]{border-color:var(--seal)}
+
+/* the first line runs the full width of the wall, like the writing on the roofs */
+.hero h1{font-size:clamp(46px,calc((min(100vw,1480px + 2*var(--gut)) - 2*var(--gut))/16.7),90px);white-space:nowrap;padding:clamp(24px,3.4vw,56px) 0 clamp(26px,3.2vw,52px)}
+/* the photo ground is the flat wall colour, so the whole village shows at any window size */
+.hero>img{width:100%;height:clamp(460px,calc(100svh - 325px),900px);max-height:52vw;object-fit:contain;object-position:50% 100%;background:var(--wall)}
+.intro{padding-block:var(--sec)}.intro p{font-size:clamp(28px,3.5vw,54px);line-height:1.28;font-weight:300;letter-spacing:-.035em;max-width:24em;text-wrap:pretty}
+
+.series{padding-bottom:var(--sec)}
+.head{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:var(--gap);align-items:end;margin-bottom:clamp(30px,3.6vw,60px)}
+.head>div:first-child{grid-column:1/-1;margin-bottom:22px}.head>p{grid-column:1/3;max-width:31em;font-size:21px;line-height:1.55}.head .go{justify-self:end}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap)}
+.tile{display:block;padding:0;border:0;background:var(--wall);overflow:hidden;aspect-ratio:4/5;cursor:zoom-in}a.tile{cursor:pointer}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.tile:hover img{transform:scale(1.025)}
+.tile.wide{grid-column:span 2;aspect-ratio:auto}
+
+.quote{background:var(--night);color:#fff;display:grid;grid-template-columns:1fr 1fr;align-items:center;margin-bottom:var(--sec)}
+.quote img{width:100%;height:100%;object-fit:cover}.quote div{padding:clamp(40px,6vw,110px)}
+.quote blockquote{margin:0;font-size:clamp(42px,5.4vw,92px);line-height:1.06;font-weight:300;letter-spacing:-.045em}.quote p{margin-top:36px;color:#b9bcbc;font-size:18px}
+
+.artist{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap);align-items:end;padding-bottom:var(--sec)}
+.artist .t{padding-left:clamp(0px,2vw,32px)}.artist .t p:not(.ko){margin:26px 0 30px}.artist img{width:100%}
+.ask{background:var(--wall)}.ask .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap);align-items:end;padding-block:clamp(72px,8vw,128px)}
+.ask h2{grid-column:span 2;font-size:clamp(46px,7.2vw,112px)}.ask p{margin-bottom:30px}
+
+.title{padding-block:clamp(44px,6.4vw,104px) clamp(36px,4.6vw,76px)}
+.words{display:grid;grid-template-columns:1fr 1fr;gap:28px clamp(28px,5vw,80px);padding-bottom:clamp(56px,6.5vw,104px)}.words p:not(.cap){font-size:clamp(21px,1.75vw,27px);line-height:1.55}.words .cap{grid-column:1/-1}
+.story{background:#eef0ef;margin-bottom:0}.story .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(28px,6vw,110px);align-items:center;padding-block:var(--sec)}
+.story h2{margin-bottom:34px}.story p{font-size:clamp(20px,1.6vw,25px);max-width:32em}.story p+p{margin-top:1em}.story .cap{font-size:16px}
+.nextup{padding-block:clamp(56px,6vw,96px)}.nextup p{color:var(--soft)}.nextup a{font-size:clamp(34px,4.4vw,68px);font-weight:300;letter-spacing:-.045em;line-height:1.15;text-decoration:none}.nextup a:hover{color:var(--seal)}
+.bio,.show{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,88px);align-items:end;padding-bottom:var(--sec)}.bio img,.show img{width:100%}
+.bio p{font-size:clamp(21px,1.75vw,27px);line-height:1.55;max-width:26em}.bio p+p{margin-top:1.1em}.bio .btn{margin-top:36px}.bio ul{list-style:none;padding:0;margin-top:36px}.show p{margin-top:20px}
+.write{align-items:start}.write img{margin-top:44px}
+form{display:grid;gap:26px}label{display:grid;gap:10px;font-weight:600}
+input,textarea,select{width:100%;font:400 20px/1.4 Pretendard,sans-serif;color:inherit;background:#fff;border:0;border-bottom:2px solid var(--ink);border-radius:0;padding:12px 0}
+form .btn{justify-self:start;margin-top:12px}.write .cap{font-size:16px}.write .cap+p{margin:0}.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+
+footer{border-top:1px solid var(--line)}.ask+footer{border:0}footer .wrap{display:flex;flex-wrap:wrap;gap:28px clamp(32px,6vw,110px);align-items:end;padding-block:56px;font-size:17px}.fnav{margin-left:auto;display:flex;gap:24px}.fnav a{text-decoration:none}.fnav a:hover{text-decoration:underline}
+.zoom{border:0;padding:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:var(--wall)}.zoom[open]{display:grid;place-items:center}
+.zoom img{max-width:100vw;max-height:100dvh;object-fit:contain}.zoom button{position:fixed;border:0;background:var(--night);color:#fff;font:400 18px/1 Pretendard,sans-serif;min-width:52px;height:52px;padding:0 20px;cursor:pointer;z-index:1}
+.x{top:20px;right:20px}.pv{left:20px;top:calc(50% - 26px)}.nx{right:20px;top:calc(50% - 26px)}.zoom .pv,.zoom .nx{font-size:32px;padding:0 0 6px}
+
+@media(max-width:820px){
+body{font-size:18px}.top .wrap{flex-wrap:wrap;gap:0 20px;padding-block:12px}.brand svg{height:40px}.top nav a{font-size:17px}
+.hero h1{white-space:normal}.hero>img{height:auto;max-height:none;padding-top:34px}
+.head>p{grid-column:1/-1}.head .go{grid-column:1/-1;justify-self:start;margin-top:18px}
+.grid{grid-template-columns:1fr 1fr}.tile.fill{grid-column:span 2;aspect-ratio:1}.grid{grid-auto-flow:dense}
+.quote,.words,.story .wrap,.bio,.show,.ask .wrap{grid-template-columns:1fr}.ask h2{grid-column:auto}
+.artist{grid-template-columns:1fr 1fr}.artist .t{grid-column:1/-1;padding:16px 0 0}.fnav{margin-left:0;width:100%}}
+@media(max-width:480px){.top nav{width:100%;justify-content:space-between}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tile img{transition:none}}

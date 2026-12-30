@@ -8,4 +8,4 @@
 
 작품과 사진의 저작권은 작가에게 있습니다. Works and photographs © Jung Minse.
 
-글꼴: Hahmlet (SIL Open Font License, `assets/fonts/OFL.txt`)
+글꼴: Pretendard (SIL Open Font License, `assets/fonts/OFL.txt`)

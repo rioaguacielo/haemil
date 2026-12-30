@@ -11,7 +11,7 @@
     "form_site": "해밀 Haemil (영문)"
   },
   "writing": {
-    "image": "studio-house-writing.jpg",
+    "image": "studio-text.jpg",
     "alt": "Brush-written Korean text in black and gold, running down the corner of a white ceramic house",
     "heading": "One of the houses reads",
     "text": [
@@ -25,133 +25,121 @@
       "slug": "my-old-stories",
       "title": "My Old Stories",
       "title_ko": "나의 옛날 이야기",
-      "text": "White ceramic houses, each with its own shape and its own story written on the roof and walls. Behind the windows sit small things: a gold moon, a crown, a few bare branches, a tiny house.",
-      "pieces": [
-        {
-          "image": "house-moon-crown.jpg",
-          "h": 78,
-          "home": true,
-          "alt": "White ceramic house with a gold moon and a gold crown in its windows"
-        },
-        {
-          "image": "house-branches-writing.jpg",
-          "h": 100,
-          "home": true,
-          "alt": "Tall narrow house with black brush writing on the roof and gold writing down the side"
-        },
-        {
-          "image": "house-branches.jpg",
-          "h": 92,
-          "alt": "Front of the tall house, with thin branches and a tiny house in its pointed window"
-        },
-        {
-          "image": "studio-house.jpg",
-          "h": 88,
-          "alt": "White house with a lit window and dense Korean writing on one corner"
-        },
-        {
-          "image": "house-gold-window.jpg",
-          "h": 62,
-          "alt": "Low, wide house with a gold ball in a small window and fine writing on the roof"
-        },
-        {
-          "image": "long-house.jpg",
-          "h": 66,
-          "alt": "Long house seen from above, with writing that turns from gold to black"
-        },
-        {
-          "image": "house-back-writing.jpg",
-          "h": 74,
-          "alt": "Back of a white house, with three short lines of Korean handwriting and the artist's signature",
-          "caption": "On the back of one house: “Sometimes longing becomes medicine.”"
-        }
-      ],
+      "text": "White ceramic houses, each with its own story written on the roof and walls. Small things wait behind the windows: a gold moon, a crown, a few bare branches.",
       "statement": [
         "My Old Stories began with the thought that a house is very much like a person. The houses look alike, yet each one holds its own shape and its own story, and inside each is a self with another world within it. The series puts that into a visual language.",
         "I hope that through these houses you will come across your own past and the stories you had forgotten, and quietly meet the person you were then."
+      ],
+      "home": [
+        {
+          "image": "moon-house.jpg",
+          "alt": "White ceramic house with a gold moon and a gold crown in its windows"
+        },
+        {
+          "image": "long-house.jpg",
+          "alt": "Long white house with black and gold handwriting over the roof and wall",
+          "wide": true
+        },
+        {
+          "image": "arch-house.jpg",
+          "alt": "Tall narrow house covered in handwriting, with bare branches in its pointed window"
+        },
+        {
+          "image": "studio-house.jpg",
+          "alt": "White house with handwriting down one side and a small yellow house in the window"
+        },
+        {
+          "image": "low-house.jpg",
+          "alt": "Low, wide house with a gold ball in its window"
+        }
+      ],
+      "more": [
+        {
+          "image": "branch-house.jpg",
+          "alt": "Front of a house with thin branches and a tiny house in its pointed window"
+        },
+        {
+          "image": "poem-house.jpg",
+          "alt": "White house with a short poem written from the roof to the ground"
+        },
+        {
+          "image": "written-house.jpg",
+          "alt": "House covered in handwriting, with a small gold-roofed house in the window"
+        }
+      ],
+      "details": [
+        {
+          "image": "d-roof.jpg",
+          "alt": "Close view of a roof with handwriting that turns from black to gold"
+        }
       ]
     },
     {
       "slug": "the-child-who-raises-a-fox",
       "title": "The Child Who Raises a Fox",
       "title_ko": "여우를 기르는 아이",
-      "text": "A child in red and white stripes, the fox from The Little Prince, and the small thoughts of ordinary days. The child rides a snail, plays the flute on a stair, and sits thinking on the Korean word for life, 삶, while a white cat sleeps nearby.",
-      "pieces": [
-        {
-          "image": "life-and-cat.jpg",
-          "h": 92,
-          "alt": "Striped figure sitting on large ceramic letters that spell the Korean word for life, beside a white cat asleep on a block",
-          "home": true
-        },
-        {
-          "image": "flute-stairs.jpg",
-          "h": 104,
-          "alt": "Tall grey panel with the striped figure playing a flute at the top of a white stair, under letter-like shapes",
-          "home": true
-        },
-        {
-          "image": "panel-moon-crown.jpg",
-          "h": 98,
-          "alt": "Panel covered in scratched Korean writing, with the striped figure on a red box, a moon, a cloud, a paper boat and a crown",
-          "home": true
-        },
-        {
-          "image": "snail-panel.jpg",
-          "h": 62,
-          "alt": "Long panel covered in Korean writing, with the striped figure riding a yellow snail and a yellow fox at the lower left",
-          "home": true
-        },
-        {
-          "image": "figure-on-houses.jpg",
-          "h": 96,
-          "alt": "Striped figure sitting on four large ceramic letters that spell the Korean word for life"
-        },
-        {
-          "image": "snail.jpg",
-          "h": 80,
-          "alt": "Striped figure waving from the back of a yellow snail, on a panel covered in Korean writing"
-        },
-        {
-          "image": "flute-detail.jpg",
-          "h": 96,
-          "alt": "Close view of the striped figure playing a flute"
-        },
-        {
-          "image": "yellow-fox.jpg",
-          "h": 70,
-          "alt": "Yellow fox with an orange scarf climbing the edge of a written panel"
-        },
-        {
-          "image": "figure-red-box.jpg",
-          "h": 100,
-          "alt": "Striped figure sitting on a deep red box, chin on hand"
-        },
-        {
-          "image": "white-cat.jpg",
-          "h": 62,
-          "alt": "White glazed cat asleep on its side with its legs in the air"
-        }
-      ],
+      "text": "A child in red and white stripes, the fox from The Little Prince, and the small thoughts of ordinary days.",
       "statement": [
         "The Child Who Raises a Fox takes the fox from The Little Prince out of its story and lets it meet a child who lives today. Together they stand for me and the one who shares my life. I make these pieces from the small thoughts of ordinary days, the way one keeps a diary or meditates. They are a kind of essay, and a poem of my own.",
         "I hope the series wakes the child in you, and brings you back to the people you hold dear and the many stories you share with them."
+      ],
+      "home": [
+        {
+          "image": "life-and-cat.jpg",
+          "alt": "Striped figure sitting on ceramic letters that spell the Korean word for life, beside a white cat asleep on a block",
+          "wide": true
+        },
+        {
+          "image": "flute-stairs.jpg",
+          "alt": "Tall grey panel with the striped figure playing a flute at the top of a white stair"
+        },
+        {
+          "image": "moon-panel.jpg",
+          "alt": "Panel covered in Korean writing, with the striped figure on a red box, a moon, a cloud, a paper boat and a crown"
+        },
+        {
+          "image": "snail-panel.jpg",
+          "alt": "Panel covered in Korean writing, with the striped figure riding a yellow snail and a yellow fox behind",
+          "wide": true
+        }
+      ],
+      "more": [],
+      "details": [
+        {
+          "image": "d-figure.jpg",
+          "alt": "Close view of the striped figure on a red box, hand to mouth"
+        },
+        {
+          "image": "d-flute.jpg",
+          "alt": "Close view of the striped figure playing a flute"
+        },
+        {
+          "image": "d-snail.jpg",
+          "alt": "Close view of the figure waving from the back of a snail"
+        },
+        {
+          "image": "d-cat.jpg",
+          "alt": "White glazed cat asleep on its side",
+          "wide": true
+        },
+        {
+          "image": "d-fox.jpg",
+          "alt": "Close view of the yellow fox with an orange scarf"
+        }
       ]
     }
   ],
   "others": [
     {
-      "image": "blocks-white-ball.jpg",
-      "h": 92,
+      "image": "white-ball.jpg",
       "alt": "White porcelain blocks stacked like a small city, with two gold blocks and a white ball"
     },
     {
-      "image": "blocks-gold-ball.jpg",
-      "h": 92,
+      "image": "gold-ball.jpg",
       "alt": "White porcelain blocks holding a mirror-bright gold ball"
     },
     {
       "image": "flower-house.jpg",
-      "h": 96,
       "alt": "House-shaped panel covered in red, blue and yellow ceramic flowers"
     }
   ],
@@ -169,5 +157,11 @@
       "alt": "Gallery floor with the striped figure and white cat on a bed of grey stones, and the white houses on plinths behind",
       "caption": "The two series shown together, October 2023"
     }
+  },
+  "quote": {
+    "image": "hand.jpg",
+    "alt": "Three short lines of Korean handwriting on white glaze, signed by the artist",
+    "text": "Sometimes longing becomes medicine.",
+    "credit": "Written by Jung Minse on the back of a house, My Old Stories"
   }
 }
