@@ -30,48 +30,77 @@
         "My Old Stories began with the thought that a house is very much like a person. The houses look alike, yet each one holds its own shape and its own story, and inside each is a self with another world within it. The series puts that into a visual language.",
         "I hope that through these houses you will come across your own past and the stories you had forgotten, and quietly meet the person you were then."
       ],
-      "home": [
+      "street": [
         {
-          "image": "moon-house.jpg",
-          "alt": "White ceramic house with a gold moon and a gold crown in its windows"
-        },
-        {
-          "image": "long-house.jpg",
-          "alt": "Long white house with black and gold handwriting over the roof and wall",
-          "wide": true
-        },
-        {
-          "image": "arch-house.jpg",
+          "image": "st-arch-house.jpg",
           "alt": "Tall narrow house covered in handwriting, with bare branches in its pointed window"
         },
         {
-          "image": "studio-house.jpg",
+          "image": "st-moon-house.jpg",
+          "alt": "White ceramic house with a gold moon and a gold crown in its windows"
+        },
+        {
+          "image": "st-long-house.jpg",
+          "alt": "Long white house with black and gold handwriting over the roof and wall"
+        },
+        {
+          "image": "st-studio-house.jpg",
           "alt": "White house with handwriting down one side and a small yellow house in the window"
         },
         {
-          "image": "low-house.jpg",
-          "alt": "Low, wide house with a gold ball in its window"
-        }
-      ],
-      "more": [
-        {
-          "image": "branch-house.jpg",
+          "image": "st-branch-house.jpg",
           "alt": "Front of a house with thin branches and a tiny house in its pointed window"
         },
         {
-          "image": "poem-house.jpg",
-          "alt": "White house with a short poem written from the roof to the ground"
+          "image": "st-low-house.jpg",
+          "alt": "Low, wide house with a gold ball in its window"
         },
         {
-          "image": "written-house.jpg",
+          "image": "st-written-house.jpg",
           "alt": "House covered in handwriting, with a small gold-roofed house in the window"
+        },
+        {
+          "image": "st-poem-house.jpg",
+          "alt": "White house with a short poem written from the roof to the ground"
         }
       ],
-      "details": [
-        {
-          "image": "d-roof.jpg",
-          "alt": "Close view of a roof with handwriting that turns from black to gold"
-        }
+      "rows": [
+        [
+          {
+            "image": "arch-house.jpg",
+            "alt": "Tall narrow house covered in handwriting, with bare branches in its pointed window"
+          },
+          {
+            "image": "moon-house.jpg",
+            "alt": "White ceramic house with a gold moon and a gold crown in its windows"
+          },
+          {
+            "image": "long-house.jpg",
+            "alt": "Long white house with black and gold handwriting over the roof and wall"
+          }
+        ],
+        [
+          {
+            "image": "studio-house.jpg",
+            "alt": "White house with handwriting down one side and a small yellow house in the window"
+          },
+          {
+            "image": "low-house.jpg",
+            "alt": "Low, wide house with a gold ball in its window"
+          },
+          {
+            "image": "branch-house.jpg",
+            "alt": "Front of a house with thin branches and a tiny house in its pointed window"
+          },
+          {
+            "image": "written-house.jpg",
+            "alt": "House covered in handwriting, with a small gold-roofed house in the window"
+          },
+          {
+            "image": "poem-house.jpg",
+            "alt": "White house with a short poem written from the roof to the ground"
+          }
+        ]
       ]
     },
     {
@@ -83,27 +112,6 @@
         "The Child Who Raises a Fox takes the fox from The Little Prince out of its story and lets it meet a child who lives today. Together they stand for me and the one who shares my life. I make these pieces from the small thoughts of ordinary days, the way one keeps a diary or meditates. They are a kind of essay, and a poem of my own.",
         "I hope the series wakes the child in you, and brings you back to the people you hold dear and the many stories you share with them."
       ],
-      "home": [
-        {
-          "image": "life-and-cat.jpg",
-          "alt": "Striped figure sitting on ceramic letters that spell the Korean word for life, beside a white cat asleep on a block",
-          "wide": true
-        },
-        {
-          "image": "flute-stairs.jpg",
-          "alt": "Tall grey panel with the striped figure playing a flute at the top of a white stair"
-        },
-        {
-          "image": "moon-panel.jpg",
-          "alt": "Panel covered in Korean writing, with the striped figure on a red box, a moon, a cloud, a paper boat and a crown"
-        },
-        {
-          "image": "snail-panel.jpg",
-          "alt": "Panel covered in Korean writing, with the striped figure riding a yellow snail and a yellow fox behind",
-          "wide": true
-        }
-      ],
-      "more": [],
       "details": [
         {
           "image": "d-figure.jpg",
@@ -120,12 +128,34 @@
         {
           "image": "d-cat.jpg",
           "alt": "White glazed cat asleep on its side",
-          "wide": true
+          "wide": 1
         },
         {
           "image": "d-fox.jpg",
           "alt": "Close view of the yellow fox with an orange scarf"
         }
+      ],
+      "rows": [
+        [
+          {
+            "image": "life-and-cat.jpg",
+            "alt": "Striped figure sitting on ceramic letters that spell the Korean word for life, beside a white cat asleep on a block"
+          },
+          {
+            "image": "flute-stairs.jpg",
+            "alt": "Tall grey panel with the striped figure playing a flute at the top of a white stair"
+          }
+        ],
+        [
+          {
+            "image": "moon-panel.jpg",
+            "alt": "Panel covered in Korean writing, with the striped figure on a red box, a moon, a cloud, a paper boat and a crown"
+          },
+          {
+            "image": "snail-panel.jpg",
+            "alt": "Panel covered in Korean writing, with the striped figure riding a yellow snail and a yellow fox behind"
+          }
+        ]
       ]
     }
   ],
