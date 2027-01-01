@@ -7,8 +7,8 @@ R=pathlib.Path(__file__).resolve().parent; D=R/'docs'; I=R/'assets/img'; e=html.
 TEXT={
 'ko':dict(works='작품',about='작가',news='소식',contact='문의',name='{studio}, {artist}의 도자 작업',skip='본문으로 바로 가기',main='주 메뉴',seal='작가 낙관',rights='작품과 사진',draft='검토용 초안',
  close='닫기',prev='이전 작품',next='다음 작품',zoom='크게 보기',ask_h='작품 문의',ask_p='마음에 드는 작품이 있으면 편하게 물어보세요. 구입이나 전시에 관한 이야기도 좋습니다.',ask_b='문의 남기기',
- desc='{place}에서 작업하는 도예가 {artist}의 도자기 집과 인물, 손글씨 작품.',h1='흙으로 지은 집에 이야기를 적습니다',village='손글씨로 덮인 하얀 도자기 집들이 모인 마을, 창 안에 금빛 달과 왕관이 보인다',
- intro='{artist}는 {place}에서 작업하는 도예가입니다. 흙으로 작은 집을 짓고, 벽과 지붕에 손으로 글을 쓰고, 창 안에 작은 물건을 하나씩 들여놓습니다.',see='작품 보기',street='집들이 늘어선 거리, 옆으로 넘겨 보기',walk='거리를 따라 걸어 보세요',back='거리 뒤로',fwd='거리 앞으로',
+ desc='{place}에서 작업하는 도예가 {artist}의 도자기 집과 인물, 손글씨 작품.',h1='흙으로 지은 집에 이야기를 적습니다',lead='창 안에는 작은 달과 왕관을 들이고, 벽에는 손으로 글을 씁니다.',village='손글씨로 덮인 하얀 도자기 집들이 모인 마을, 창 안에 금빛 달과 왕관이 보인다',
+ intro='{artist}는 {place}에서 작업하는 도예가입니다. 집이 사람을 많이 닮았다고 생각해, 저마다 다른 모습과 이야기를 지닌 집을 흙으로 빚습니다.',see='작품 보기',street='집들이 늘어선 거리, 옆으로 넘겨 보기',walk='거리를 따라 걸어 보세요',back='거리 뒤로',fwd='거리 앞으로',
  more='작가 소개',read='연작 이야기 읽기',other='그 밖의 작품',said='{artist}, 작가의 글',nxt='다음 연작',show='전시와 판매',none='지금은 예정된 전시나 판매 소식이 없습니다. 문의를 남겨 주시면 다음 소식을 알려드리겠습니다.',
  o1='그 밖의 작품',o2='전시와 판매',o3='기타',f1='이름',f2='연락처 (전화번호나 이메일)',f3='어떤 문의인가요?',f4='내용',send='문의 보내기',sending='보내는 중',priv='남겨 주신 정보는 답변을 드리는 데에만 씁니다.',
  ok='고맙습니다. 문의가 잘 전달되었습니다.',bad='문의를 보내지 못했습니다. 잠시 뒤 다시 시도해 주세요.',write_p='궁금한 작품의 이름이나 생김새를 적어 주시면 답변을 드리기 쉽습니다.',other_lang='en'),
@@ -74,14 +74,28 @@ p.onclick=()=>g(-1);n.onclick=()=>g(1);const u=()=>{p.disabled=t.scrollLeft<4;n.
 
     a,b=SR
     street=''.join(f'<a href="{{up}}works/{a["slug"]}/">{img(p,eager=True)}</a>' for p in a['street'])
-    page('',NAME,t['desc'],
-     f'<section class="hero"><div class="wrap"><h1>{t["h1"]}</h1></div>'
-     +img({'image':'village.jpg','alt':t['village']},eager=True)
-     +f'</section><section class="wrap intro">{LOGO}<p>{e(t["intro"])}</p></section>'
-     +f'<section class="series">{head(a,f"""<a class="go" href="{{up}}works/{a["slug"]}/">{t["see"]}</a>""")}<div class="street"><div class="track" tabindex="0" role="region" aria-label="{t["street"]}">{street}</div></div>'
-     +f'<div class="wrap walk"><p>{t["walk"]}</p><button type="button" aria-label="{t["back"]}">{ARW%"M20 12H4m6-6-6 6 6 6"}</button><button type="button" aria-label="{t["fwd"]}">{ARW%"M4 12h16m-6-6 6 6-6 6"}</button></div></section>'+QUOTE
-     +f'<section class="series">{head(b,f"""<a class="go" href="{{up}}works/{b["slug"]}/">{t["see"]}</a>""")}{hang(b["rows"],"works/"+b["slug"]+"/")}</section>'
-     +f'<section class="wrap artist">{img(A)}<div><h2>{e(S["artist"])}</h2><p class="ko" lang="{SUB}">{e(S["artist_ko"])}</p><p>{e(A["paragraphs"][0])}</p><a class="go" href="{{up}}about/">{t["more"]}</a></div></section>'+ask(),'',WALK)
+    if LANG=='ko':
+        # The Korean home page: quieter type, and the artist's own moon, cloud, boat, figure and handwriting as decoration
+        M=lambda n,c,alt='':img({'image':f'm-{n}.webp','alt':alt},c,True)
+        det={p['image']:p for p in b['details']}
+        page('',NAME,t['desc'],
+         f'<section class="hero"><div class="wrap"><h1>{t["h1"]}</h1><p class="lead">{e(t["lead"])}</p><a class="go" href="{{up}}works/">{t["see"]}</a></div>{M("moon","moon")}{M("cloud","cloud")}'
+         +img({'image':'village.jpg','alt':t['village']},'village',True)+f'</section><section class="wrap intro">{LOGO}<p>{e(t["intro"])}</p></section>'
+         +f'<section class="series">{head(a,f"""<a class="go" href="{{up}}works/{a["slug"]}/">{t["see"]}</a>""")}<div class="street"><div class="track" tabindex="0" role="region" aria-label="{t["street"]}">{street}</div></div>'
+         +f'<div class="wrap walk"><p>{t["walk"]}</p><button type="button" aria-label="{t["back"]}">{ARW%"M20 12H4m6-6-6 6 6 6"}</button><button type="button" aria-label="{t["fwd"]}">{ARW%"M4 12h16m-6-6 6 6-6 6"}</button></div></section>'
+         +f'<section class="wrap hand">{M("boat","boat")}{M("hand","ink",Q["text"])}{M("sign","sign","정민세 서명")}<p class="cap">{e(Q["credit"])}</p></section>'
+         +f'<section class="series fox">{head(b,f"""<a class="go" href="{{up}}works/{b["slug"]}/">{t["see"]}</a>""")}<div class="wrap shelf">{M("child","child")}<div class="close">'
+         +''.join(f'<a{" class=wide" if n=="d-cat.jpg" else ""} href="{{up}}works/{b["slug"]}/">{img(det[n])}</a>' for n in('d-flute.jpg','d-cat.jpg','d-snail.jpg','d-fox.jpg'))+'</div></div></section>'
+         +f'<section class="wrap artist">{img(A)}<div><h2>{e(S["artist"])}</h2><p class="ko" lang="{SUB}">{e(S["artist_ko"])}</p>'+''.join(f'<p>{e(x)}</p>' for x in A['paragraphs'])+f'<a class="go" href="{{up}}about/">{t["more"]}</a></div>{img(X)}</section>'+ask(),'',WALK)
+    else:
+        page('',NAME,t['desc'],
+         f'<section class="hero"><div class="wrap"><h1>{t["h1"]}</h1></div>'
+         +img({'image':'village.jpg','alt':t['village']},eager=True)
+         +f'</section><section class="wrap intro">{LOGO}<p>{e(t["intro"])}</p></section>'
+         +f'<section class="series">{head(a,f"""<a class="go" href="{{up}}works/{a["slug"]}/">{t["see"]}</a>""")}<div class="street"><div class="track" tabindex="0" role="region" aria-label="{t["street"]}">{street}</div></div>'
+         +f'<div class="wrap walk"><p>{t["walk"]}</p><button type="button" aria-label="{t["back"]}">{ARW%"M20 12H4m6-6-6 6 6 6"}</button><button type="button" aria-label="{t["fwd"]}">{ARW%"M4 12h16m-6-6 6 6-6 6"}</button></div></section>'+QUOTE
+         +f'<section class="series">{head(b,f"""<a class="go" href="{{up}}works/{b["slug"]}/">{t["see"]}</a>""")}{hang(b["rows"],"works/"+b["slug"]+"/")}</section>'
+         +f'<section class="wrap artist">{img(A)}<div><h2>{e(S["artist"])}</h2><p class="ko" lang="{SUB}">{e(S["artist_ko"])}</p><p>{e(A["paragraphs"][0])}</p><a class="go" href="{{up}}about/">{t["more"]}</a></div></section>'+ask(),'',WALK)
 
     page('works/',f'{t["works"]} | {S["studio"]}',t['desc'],
      f'<section class="wrap title"><h1>{t["works"]}</h1></section>'

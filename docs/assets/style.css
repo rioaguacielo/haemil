@@ -1,7 +1,7 @@
-@font-face{font-family:Newsreader;font-weight:200 800;src:url(fonts/newsreader.woff2?v=9a9153ae) format("woff2");font-display:swap}
-@font-face{font-family:Pretendard;font-weight:400;src:url(fonts/pretendard-400.woff2?v=9a9153ae) format("woff2");font-display:swap}
-@font-face{font-family:Pretendard;font-weight:600;src:url(fonts/pretendard-600.woff2?v=9a9153ae) format("woff2");font-display:swap}
-@font-face{font-family:"Gowun Batang";font-weight:400;src:url(fonts/gowun-batang.woff2?v=9a9153ae) format("woff2");font-display:swap}
+@font-face{font-family:Newsreader;font-weight:200 800;src:url(fonts/newsreader.woff2?v=c31cf756) format("woff2");font-display:swap}
+@font-face{font-family:Pretendard;font-weight:400;src:url(fonts/pretendard-400.woff2?v=c31cf756) format("woff2");font-display:swap}
+@font-face{font-family:Pretendard;font-weight:600;src:url(fonts/pretendard-600.woff2?v=c31cf756) format("woff2");font-display:swap}
+@font-face{font-family:"Gowun Batang";font-weight:400;src:url(fonts/gowun-batang.woff2?v=c31cf756) format("woff2");font-display:swap}
 /* wall: the ground colour inside every photo of a piece. Serif: titles and the artist's own words. Sans: the studio's guidance. */
 :root{--wall:#c5c9c7;--ink:#1d1f20;--soft:#5b605f;--line:#d9dcda;--seal:#c4161c;--serif:Newsreader,Georgia,"Times New Roman",serif;--gut:clamp(20px,4.6vw,72px);--sec:clamp(84px,10.5vw,168px)}
 :root:lang(ko){--serif:"Gowun Batang",AppleMyungjo,Batang,serif}
@@ -77,13 +77,33 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:24px clamp(28px,5vw,88px);align-ite
 .ask .wrap{padding-top:60px}.ask img{justify-self:center;height:auto;width:min(88%,360px)}.fnav{margin-left:0;width:100%}}
 @media(max-width:480px){.top nav{width:100%;justify-content:space-between}}
 
-/* Korean: words never break in the middle, lines sit further apart, letters a little closer */
-:lang(ko) body{word-break:keep-all;line-height:1.75;letter-spacing:-.012em}
-:lang(ko) :is(h1,h2,blockquote){font-weight:400;letter-spacing:-.045em;line-height:1.28}
-:lang(ko) h1{font-size:clamp(38px,4.6vw,72px)}:lang(ko) h2{font-size:clamp(32px,3.3vw,52px)}
-:lang(ko) .hero h1{max-width:8em;font-size:clamp(38px,min(4.7vw,8.8svh),82px);line-height:1.3}
-:lang(ko) .quote blockquote{font-size:clamp(34px,4vw,64px)}
-:lang(ko) .intro p{font-weight:400;font-size:clamp(21px,2.05vw,31px);line-height:1.75;letter-spacing:-.03em}
-:lang(ko) .said>div:last-child p:not(.cap){font-weight:400;font-size:clamp(20px,1.7vw,25px);line-height:1.9;letter-spacing:-.025em;max-width:30em}
-:lang(ko) .story p:not(.cap){font-weight:400;font-size:clamp(19px,1.5vw,22px);line-height:1.95;letter-spacing:-.025em}
-:lang(ko) .nextup a{font-weight:400;font-size:clamp(30px,3.3vw,52px);letter-spacing:-.045em}
+/* Korean: words never break in the middle, lines sit further apart, letters a little closer, and the type stays small */
+:root:lang(ko){--sec:clamp(72px,8vw,128px)}
+:lang(ko) body{font-size:17px;word-break:keep-all;line-height:1.8;letter-spacing:-.012em}
+:lang(ko) :is(h1,h2){font-weight:400;letter-spacing:-.04em;line-height:1.36}
+:lang(ko) h1{font-size:clamp(30px,3.1vw,46px)}:lang(ko) h2{font-size:clamp(26px,2.3vw,35px)}
+:lang(ko) .ko{font-size:15px;margin-top:6px}:lang(ko) .go{margin-top:16px}:lang(ko) .brand{font-size:23px}:lang(ko) .brand svg{height:70px}
+:lang(ko) .hero{height:clamp(560px,94svh,940px)}
+:lang(ko) .hero h1{padding-top:clamp(150px,27svh,250px);max-width:9em;font-size:clamp(31px,min(3.4vw,6.4svh),54px);line-height:1.42}
+:lang(ko) .lead{position:relative;z-index:1;max-width:19em;margin-top:18px;text-wrap:balance}:lang(ko) .hero .go{position:relative;z-index:1}
+.hero .moon,.hero .cloud{position:absolute;z-index:1;height:auto}.hero .moon{width:clamp(54px,5.6vw,92px);right:25%;top:17%}.hero .cloud{width:clamp(70px,7.6vw,124px);right:7%;top:30%;animation:drift 11s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translateX(-26px)}}@media(prefers-reduced-motion:reduce){.hero .cloud{animation:none}}
+:lang(ko) .intro svg{max-width:250px}:lang(ko) .intro{grid-template-columns:4fr 8fr}
+:lang(ko) .intro p{font-weight:400;font-size:clamp(19px,1.5vw,23px);line-height:1.95;letter-spacing:-.025em;max-width:27em}
+:lang(ko) .head>div>p{text-wrap:pretty}:lang(ko) .head{margin-bottom:clamp(26px,2.8vw,42px)}:lang(ko) .track img{height:clamp(360px,60svh,600px)}
+.hand{position:relative;display:grid;justify-items:center;padding-block:clamp(10px,2vw,32px) calc(var(--sec)*1.15)}.hand .ink{width:clamp(230px,27vw,410px)}.hand .sign{width:clamp(84px,8vw,118px);margin:26px 0 0 clamp(150px,23vw,350px)}.hand .cap{margin-top:30px}
+.hand .boat{position:absolute;width:clamp(64px,8.4vw,136px);left:max(var(--gut),calc(50% - 440px));top:38%}
+.shelf{position:relative}.shelf .child{position:absolute;z-index:1;width:clamp(84px,9.4vw,146px);height:auto;right:calc(var(--gut) + 5%);bottom:calc(100% - 14px)}
+:lang(ko) .fox .head{padding-right:calc(var(--gut) + clamp(150px,17vw,270px))}
+.close{display:grid;grid-template-columns:4fr 8fr 4fr 4fr;gap:clamp(8px,1vw,16px)}.close img{width:100%;height:clamp(240px,27vw,430px);object-fit:cover}
+:lang(ko) .artist:has(div+img){grid-template-columns:4fr 5fr 4fr;gap:clamp(28px,4.4vw,72px);align-items:center}:lang(ko) .artist img{aspect-ratio:4/5;object-fit:cover}:lang(ko) .artist p:not(.ko){margin-top:18px}
+:lang(ko) .quote blockquote{font-weight:400;letter-spacing:-.04em;line-height:1.5;font-size:clamp(26px,2.5vw,38px)}
+:lang(ko) .bio p:not(.ko){font-size:18px}
+:lang(ko) .said>div:last-child p:not(.cap){font-weight:400;font-size:clamp(18px,1.3vw,20px);line-height:2;letter-spacing:-.02em;max-width:34em}
+:lang(ko) .story p:not(.cap){font-weight:400;font-size:clamp(17px,1.2vw,19px);line-height:2;letter-spacing:-.02em;max-width:33em}
+:lang(ko) .nextup a{font-weight:400;font-size:clamp(25px,2.3vw,35px);letter-spacing:-.04em}
+:lang(ko) .ask img{height:clamp(280px,27vw,420px)}:lang(ko) .btn{font-size:16px;padding:15px 25px}
+@media(max-width:820px){:root:lang(ko) .hero{height:auto}:lang(ko) .hero h1{padding-top:158px}.hero .moon{top:auto;right:12%;bottom:52vw;width:52px}.hero .cloud{top:auto;right:34%;bottom:43vw;width:64px}
+:lang(ko) .hero>.village{margin-top:34px}:lang(ko) .intro,:lang(ko) .artist:has(div+img){grid-template-columns:1fr}:lang(ko) .intro svg{max-width:170px}
+:lang(ko) .track img{height:clamp(320px,50svh,460px)}:lang(ko) .fox .head{padding-right:var(--gut)}.shelf{padding-top:118px}.shelf .child{bottom:auto;top:0;width:76px}.close{grid-template-columns:1fr 1fr 1fr}.close .wide{grid-column:1/-1;order:-1}.close img{height:auto;aspect-ratio:4/5}.close .wide img{aspect-ratio:8/5}
+.hand{padding-top:56px}.hand .boat{left:var(--gut);top:-14px;width:58px}:lang(ko) .ask img{height:auto}}
