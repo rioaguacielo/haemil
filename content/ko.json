@@ -1,0 +1,198 @@
+{
+  "site": {
+    "studio": "해밀",
+    "artist": "정민세",
+    "artist_ko": "Jung Minse",
+    "place": "경기도 여주",
+    "draft": true,
+    "form_action": "https://script.google.com/macros/s/AKfycbzSGkYzuGvQp_G6xVHZZHuydilduFrVXoZ3H0_-JMAJZCFAsgzDZS4NiYXvOauJ6zCG/exec",
+    "public_email": "",
+    "instagram": "",
+    "form_site": "해밀 Haemil (한글)",
+    "studio_en": "Haemil"
+  },
+  "writing": {
+    "image": "studio-text.jpg",
+    "alt": "하얀 도자기 집 모서리에 검은 붓글씨와 금빛 글씨로 빼곡히 적은 글",
+    "heading": "집에 적힌 글",
+    "text": [
+      "혼자 쓰기엔 좀 넓네. 내 작업장에 와 본 사람들이 많이 하는 얘기. 그래서 겨울이 되면 딱히 이 공간을 데울 방법이 없어 선풍기 모양 온열기를 작업하는 위치로 질질 끌고 다니며 그렇게 겨울나기를 한다.",
+      "살다 보면 여기서 치이고 저기서 치이고 이래서 서럽고 저래서 서운하고 가슴 시린 날이 많은데 그때마다 어린 시절 행복했던 추억들을 꺼내보곤 한다. 그렇게 추억은 춥고 시린 순간들을 데워주는 온열기가 되어 내가 힘내 버틸 수 있게 해준다. 온 세상을 다 따뜻하게 하진 못해도 말이다."
+    ],
+    "credit": "작가가 ‘나의 옛날 이야기’ 가운데 한 집의 벽에 손으로 쓴 글"
+  },
+  "series": [
+    {
+      "slug": "my-old-stories",
+      "title": "나의 옛날 이야기",
+      "title_ko": "My Old Stories",
+      "text": "하얀 도자기 집의 지붕과 벽에 저마다 다른 이야기가 적혀 있습니다. 창 안에는 금빛 달과 왕관, 마른 나뭇가지가 놓여 있습니다.",
+      "statement": [
+        "집은 사람과 참 많이도 닮아 있다는 생각에서 시작된 ‘나의 옛날 이야기’ 시리즈는 저마다 각자 비슷하지만 다른 모습과 이야기를 품고, 또 각자 내면에 또 다른 세계를 지니고 있는 자아가 있음을 시각적인 언어로 풀어내고 있는 작업이다.",
+        "이 시리즈를 통해서 당신의 지난 시간들과 잊혀졌던 이야기들을 발견하길 바라며, 오롯이 그 시절의 당신을 만날 수 있기를 기대해 본다."
+      ],
+      "street": [
+        {
+          "image": "st-arch-house.jpg",
+          "alt": "벽 가득 손글씨를 적은 높고 좁은 집, 뾰족한 창 안에 마른 나뭇가지가 있다"
+        },
+        {
+          "image": "st-moon-house.jpg",
+          "alt": "창 안에 금빛 달과 금빛 왕관이 있는 하얀 도자기 집"
+        },
+        {
+          "image": "st-long-house.jpg",
+          "alt": "지붕과 벽에 검은 글씨와 금빛 글씨를 적은 길쭉한 하얀 집"
+        },
+        {
+          "image": "st-studio-house.jpg",
+          "alt": "한쪽 벽에 글을 적은 하얀 집, 창 안에 작은 노란 집이 있다"
+        },
+        {
+          "image": "st-branch-house.jpg",
+          "alt": "뾰족한 창 안에 가는 나뭇가지와 작은 집이 있는 집의 정면"
+        },
+        {
+          "image": "st-low-house.jpg",
+          "alt": "창 안에 금빛 공이 있는 낮고 넓은 집"
+        },
+        {
+          "image": "st-written-house.jpg",
+          "alt": "온통 손글씨로 덮인 집, 창 안에 금빛 지붕의 작은 집이 있다"
+        },
+        {
+          "image": "st-poem-house.jpg",
+          "alt": "지붕에서 바닥까지 짧은 시를 적은 하얀 집"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "image": "arch-house.jpg",
+            "alt": "벽 가득 손글씨를 적은 높고 좁은 집, 뾰족한 창 안에 마른 나뭇가지가 있다"
+          },
+          {
+            "image": "moon-house.jpg",
+            "alt": "창 안에 금빛 달과 금빛 왕관이 있는 하얀 도자기 집"
+          },
+          {
+            "image": "long-house.jpg",
+            "alt": "지붕과 벽에 검은 글씨와 금빛 글씨를 적은 길쭉한 하얀 집"
+          }
+        ],
+        [
+          {
+            "image": "studio-house.jpg",
+            "alt": "한쪽 벽에 글을 적은 하얀 집, 창 안에 작은 노란 집이 있다"
+          },
+          {
+            "image": "low-house.jpg",
+            "alt": "창 안에 금빛 공이 있는 낮고 넓은 집"
+          },
+          {
+            "image": "branch-house.jpg",
+            "alt": "뾰족한 창 안에 가는 나뭇가지와 작은 집이 있는 집의 정면"
+          },
+          {
+            "image": "written-house.jpg",
+            "alt": "온통 손글씨로 덮인 집, 창 안에 금빛 지붕의 작은 집이 있다"
+          },
+          {
+            "image": "poem-house.jpg",
+            "alt": "지붕에서 바닥까지 짧은 시를 적은 하얀 집"
+          }
+        ]
+      ]
+    },
+    {
+      "slug": "the-child-who-raises-a-fox",
+      "title": "여우를 기르는 아이",
+      "title_ko": "The Child Who Raises a Fox",
+      "text": "빨간 줄무늬 옷을 입은 아이가 어린 왕자의 여우와 함께 삽니다. 평범한 날에 떠오른 작은 생각들을 빚은 연작입니다.",
+      "statement": [
+        "‘여우를 기르는 아이’ 시리즈는 어린왕자에 나오는 여우를 동화 밖으로 데리고 와 현재 살아가는 ‘아이’와 만나게 함으로써 ‘나와 반려자’를 나타내어, 소소한 우리 일상 속 작은 상념들을 일기 쓰듯, 명상하듯 만들어가고 있는 일종의 수필이며 자작시이다.",
+        "이 시리즈를 통해 잊고 지내던 당신 안의 동심을 깨우고, 당신 곁의 소중한 이들과 그들과의 수많은 이야기들을 다시 마주하길 바란다."
+      ],
+      "details": [
+        {
+          "image": "d-figure.jpg",
+          "alt": "빨간 상자 위에서 입에 손을 모은 줄무늬 옷 아이"
+        },
+        {
+          "image": "d-flute.jpg",
+          "alt": "피리를 부는 줄무늬 옷 아이"
+        },
+        {
+          "image": "d-snail.jpg",
+          "alt": "달팽이 등에서 손을 흔드는 아이"
+        },
+        {
+          "image": "d-cat.jpg",
+          "alt": "옆으로 누워 잠든 하얀 고양이",
+          "wide": 1
+        },
+        {
+          "image": "d-fox.jpg",
+          "alt": "주황색 목도리를 두른 노란 여우"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "image": "life-and-cat.jpg",
+            "alt": "‘삶’이라는 도자기 글자 위에 앉은 줄무늬 옷 아이와 받침 위에 잠든 하얀 고양이"
+          },
+          {
+            "image": "flute-stairs.jpg",
+            "alt": "회색 판 위 하얀 계단 꼭대기에서 피리를 부는 아이"
+          }
+        ],
+        [
+          {
+            "image": "moon-panel.jpg",
+            "alt": "글이 가득한 판에 빨간 상자 위의 아이와 달, 구름, 종이배, 왕관이 있다"
+          },
+          {
+            "image": "snail-panel.jpg",
+            "alt": "글이 가득한 판에 노란 달팽이를 탄 아이와 뒤따르는 노란 여우가 있다"
+          }
+        ]
+      ]
+    }
+  ],
+  "others": [
+    {
+      "image": "white-ball.jpg",
+      "alt": "작은 도시처럼 쌓은 하얀 도자 블록과 금빛 블록 두 개, 하얀 공"
+    },
+    {
+      "image": "gold-ball.jpg",
+      "alt": "거울처럼 빛나는 금빛 공을 품은 하얀 도자 블록"
+    },
+    {
+      "image": "flower-house.jpg",
+      "alt": "빨강, 파랑, 노랑 도자 꽃으로 덮은 집 모양 판"
+    }
+  ],
+  "news": [],
+  "about": {
+    "image": "jung-minse.jpg",
+    "alt": "전시장 액자 앞에서 웃고 있는 줄무늬 스웨터 차림의 정민세 작가",
+    "paragraphs": [
+      "정민세는 경기도 여주에서 작업하는 도예가입니다. 공방 해밀에서 생활자기와 캘리그라피 작품, 작은 도자 소품을 만듭니다.",
+      "흙으로 빚은 면에 손글씨를 직접 적습니다. 그래서 해밀의 작품은 바라보는 것이면서 읽는 것이기도 합니다."
+    ],
+    "cv": [],
+    "exhibition": {
+      "image": "exhibition.jpg",
+      "alt": "회색 자갈 위에 놓인 줄무늬 옷 아이와 하얀 고양이, 그 뒤 받침대 위의 하얀 집들",
+      "caption": "두 연작을 함께 선보인 전시, 2023년 10월"
+    }
+  },
+  "quote": {
+    "image": "hand.jpg",
+    "alt": "하얀 유약 위에 세 줄로 쓴 손글씨와 작가 서명",
+    "text": "때론 그리움이 약이 된다.",
+    "credit": "작가가 ‘나의 옛날 이야기’ 집 뒷면에 쓴 글"
+  }
+}
